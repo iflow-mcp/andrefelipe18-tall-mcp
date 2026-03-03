@@ -1,11 +1,11 @@
 {
-  "name": "tall-mcp",
+  "name": "@iflow-mcp/andrefelipe18-tall-mcp",
   "version": "0.1.0",
   "description": "MCP server for TALL stack (Tailwind, Alpine, Laravel, Livewire)",
   "type": "module",
   "license": "MIT",
   "bin": {
-    "tall-server": "build/index.js"
+    "iflow-mcp_andrefelipe18-tall-mcp": "build/index.js"
   },
   "files": [
     "build"
